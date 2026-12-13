@@ -132,9 +132,6 @@ adb shell pm uninstall -k --user 0 com.samsung.android.scloud
 echo Samsung Core Service
 adb shell pm uninstall -k --user 0 com.samsung.android.scs
 
-echo Samsung Keyboard
-adb shell pm uninstall -k --user 0 com.samsung.android.honeyboard
-
 echo Samsung Kids Installer
 adb shell pm uninstall -k --user 0 com.samsung.android.kidsinstaller
 
@@ -259,9 +256,6 @@ adb shell pm uninstall -k --user 0 com.samsung.android.scloud
 echo Samsung Core Service
 adb shell pm uninstall -k --user 0 com.samsung.android.scs
 
-echo Samsung Keyboard
-adb shell pm uninstall -k --user 0 com.samsung.android.honeyboard
-
 echo Samsung Kids Installer
 adb shell pm uninstall -k --user 0 com.samsung.android.kidsinstaller
 
@@ -291,6 +285,9 @@ adb shell pm uninstall -k --user 0 android.autoinstalls.config.samsung
 
 echo Config Message (Samsung)
 adb shell pm uninstall -k --user 0 com.wsomacp
+
+echo Messages (Google)
+adb shell pm uninstall -k --user 0 com.google.android.apps.messaging
 
 echo Config Update (CID Manager)
 adb shell pm uninstall -k --user 0 com.samsung.android.cidmanager
