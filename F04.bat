@@ -49,6 +49,10 @@ adb shell pm uninstall -k --user 0 com.samsung.android.mapsagent
 
 echo Discover
 adb shell pm uninstall -k --user 0 com.samsung.discover
+adb shell pm uninstall -k --user 0 com.samsung.discover.sep
+
+echo My Galaxy
+adb shell pm uninstall -k --user 0 com.mygalaxy
 
 echo Samsung Checkout
 adb shell pm uninstall -k --user 0 com.sec.android.app.billing
@@ -74,6 +78,10 @@ adb shell pm uninstall -k --user 0 com.samsung.android.mapsagent
 
 echo Discover
 adb shell pm uninstall -k --user 0 com.samsung.discover
+adb shell pm uninstall -k --user 0 com.samsung.discover.sep
+
+echo My Galaxy
+adb shell pm uninstall -k --user 0 com.mygalaxy
 
 echo Samsung Checkout
 adb shell pm uninstall -k --user 0 com.sec.android.app.billing
@@ -84,8 +92,14 @@ adb shell pm uninstall -k --user 0 com.sec.android.easyMover
 echo Ad Privacy
 adb shell pm uninstall -k --user 0 com.google.android.adservices.api
 
+echo Android Auto
+adb shell pm uninstall -k --user 0 com.google.android.projection.gearhead
+
 echo Android Switch
 adb shell pm uninstall -k --user 0 com.google.android.apps.restore
+
+echo Android Setup
+adb shell pm uninstall -k --user 0 com.google.setupwizard
 
 echo AppCloud
 adb shell pm uninstall -k --user 0 com.aura.oobe.samsung
@@ -183,6 +197,9 @@ adb shell pm uninstall -k --user 0 com.samsung.android.app.reminder
 echo Samsung Intelligence Service
 adb shell pm uninstall -k --user 0 com.samsung.android.intellivoiceservice
 
+echo OneDrive
+adb shell pm uninstall -k --user 0 com.microsoft.skydrive
+
 echo ----------------------------------------------------------------
 echo RAW ANDROID profile complete.
 goto done
@@ -198,6 +215,10 @@ adb shell pm uninstall -k --user 0 com.samsung.android.mapsagent
 
 echo Discover
 adb shell pm uninstall -k --user 0 com.samsung.discover
+adb shell pm uninstall -k --user 0 com.samsung.discover.sep
+
+echo My Galaxy
+adb shell pm uninstall -k --user 0 com.mygalaxy
 
 echo Samsung Checkout
 adb shell pm uninstall -k --user 0 com.sec.android.app.billing
@@ -205,11 +226,17 @@ adb shell pm uninstall -k --user 0 com.sec.android.app.billing
 echo Smart Switch
 adb shell pm uninstall -k --user 0 com.sec.android.easyMover
 
+echo Android Auto
+adb shell pm uninstall -k --user 0 com.google.android.projection.gearhead
+
 echo Ad Privacy
 adb shell pm uninstall -k --user 0 com.google.android.adservices.api
 
 echo Android Switch
 adb shell pm uninstall -k --user 0 com.google.android.apps.restore
+
+echo Android Setup
+adb shell pm uninstall -k --user 0 com.google.setupwizard
 
 echo AppCloud
 adb shell pm uninstall -k --user 0 com.aura.oobe.samsung
@@ -375,6 +402,9 @@ adb shell pm uninstall -k --user 0 com.android.providers.userdictionary
 
 echo YouTube
 adb shell pm uninstall -k --user 0 com.google.android.youtube
+
+echo OneDrive
+adb shell pm uninstall -k --user 0 com.microsoft.skydrive
 
 echo ----------------------------------------------------------------
 echo MINIMAL profile complete.
