@@ -215,6 +215,8 @@ adb shell pm uninstall -k --user 0 com.samsung.android.mapsagent
 
 echo Discover
 adb shell pm uninstall -k --user 0 com.samsung.discover
+
+echo Discover Setup
 adb shell pm uninstall -k --user 0 com.samsung.discover.sep
 
 echo My Galaxy
